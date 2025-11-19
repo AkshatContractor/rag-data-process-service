@@ -1,0 +1,21 @@
+# Cloud Function & FastAPI
+functions-framework==3.9.2
+fastapi==0.121.0
+uvicorn[standard]==0.38.0
+python-multipart==0.0.20
+
+# Google Cloud
+google-cloud-storage==3.4.1
+google-auth==2.39.0
+
+# Vector Database
+qdrant-client==1.15.1
+
+# Document Processing
+PyPDF2==3.0.1
+
+# Environment
+python-dotenv==1.2.1
+
+#Google gemini
+google-genai==1.48.0

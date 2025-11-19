@@ -1,0 +1,58 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Build Artifacts
+dist/
+build/
+*.egg-info/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Large files
+*.pdf
+*.docx
+*.csv
+*.json
+*.xlsx
+*.zip
+
+# Text files EXCEPT requirements.txt
+*.txt
+!requirements.txt
+
+# Tests / Dev folders
+tests/
+test/
+notebooks/
+scripts/
+local_test.py
+
+# Docker files
+docker-compose.yml
+docker-compose.yaml
